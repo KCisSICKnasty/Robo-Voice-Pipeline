@@ -1,0 +1,22 @@
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Pipeline working folders
+get_lines/
+output/
+
+# Generated audio/lip/fuz artifacts
+*.wav
+*.xwm
+*.lip
+*.fuz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE Editor
+.vscode/
