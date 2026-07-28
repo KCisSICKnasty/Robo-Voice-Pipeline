@@ -1,5 +1,5 @@
 <#
-    Build-FuzFiles.ps1
+    Generate-FuzFiles.ps1
     Converts every .wav under a voice folder to .xwm, then runs LIPFuzer to pack
     each matching .lip + .xwm pair into a .fuz file.
 
@@ -7,7 +7,7 @@
       1. Edit the CONFIG block below.
       2. xwmaencode.exe and LIPFuzer.exe are expected to sit directly in $VoiceBaseFolder
       3. Run:
-        powershell -ExecutionPolicy Bypass -File .\Build-FuzFiles.ps1
+        powershell -ExecutionPolicy Bypass -File .\Generate-FuzFiles.ps1
 
     Run this AFTER Generate-LipFiles.ps1 has produced .lip files next to the final wavs.
 #>
