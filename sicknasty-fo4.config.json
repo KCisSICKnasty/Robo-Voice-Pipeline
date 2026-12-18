@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "author": "kcissicknasty",
+  "game": "Fallout4",
+  "fork_repo": "KCisSICKnasty/Robo-Voice-Pipeline",
+  "upstream_branch": "main",
+  "license": "MIT",
+  "role": "Voice synthesis pipeline reference for Chet in Radhorses",
+  "suite_targets": [
+    "Radhorses"
+  ],
+  "read_only_default": true,
+  "env_overrides": {
+    "fo4_root": "LIBNASTY_FO4_ROOT",
+    "mo2_root": "LIBNASTY_MO2_ROOT",
+    "xedit_exe": "LIBNASTY_XEDIT",
+    "outputs_root": "LIBNASTY_OUTPUTS_ROOT",
+    "script_library": "LIBNASTY_SCRIPT_LIBRARY",
+    "duckdb_index": "LIBNASTY_DUCKDB"
+  }
+}
